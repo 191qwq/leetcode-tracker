@@ -1,0 +1,20 @@
+﻿# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Config cache (user-specific)
+.leetcode-tracker/
+
+# Distribution
+dist/
+build/
+*.egg-info/
